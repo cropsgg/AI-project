@@ -1,0 +1,74 @@
+# SleepMonitor - Git Ignore File
+
+# Large datasets (will be downloaded separately)
+sleepmonitor/data/
+SLP-Dataset/
+Snoring D/
+
+# Large model files (will use Git LFS or external hosting)
+sleepmonitor/models/*.pt
+sleepmonitor/models/*.pth
+sleepmonitor/models/*.onnx
+
+# Third-party repositories (will be downloaded separately)
+sleepmonitor/third_party/
+
+# Training outputs and cache
+sleepmonitor/third_party/yolov5/runs/
+sleepmonitor/third_party/yolov5/.git/
+sleepmonitor/third_party/Sitting-Posture-Detection-YOLOv5/.git/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
+sleep_timeline_*.json
+test_timeline.json
+
+# Jupyter notebooks checkpoints
+.ipynb_checkpoints/
+
+# Model training artifacts
+*.csv
+*.txt
+!requirements.txt
+!README.txt
+
+# Audio/video test files
+*.wav
+*.mp3
+*.mp4
+*.avi
+*.mov
+
+# Large image files (keep small samples)
+*.jpg
+*.jpeg
+*.png
+!sample_*.jpg
+!sample_*.png
